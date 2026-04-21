@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="min-h-screen bg-gray-50 text-gray-800 font-sans">
+    <div class="max-w-2xl mx-auto px-6 py-12">
+        <nav class="mb-8 flex gap-4 text-sm text-indigo-600 font-medium">
+            <a href="index.html" class="hover:underline">Home</a>
+            <a href="list.html" class="hover:underline">List</a>
+            <a href="table.html" class="hover:underline">Table</a>
+            <a href="image.html" class="hover:underline">Image</a>
+            <a href="form.html" class="hover:underline">Form</a>
+        </nav>
+
+        <form method="post" class="bg-white rounded-2xl shadow-sm border border-gray-200 p-8 space-y-6">
+            <fieldset class="border border-gray-200 rounded-xl p-6 space-y-4">
+                <legend class="text-lg font-semibold text-indigo-700 px-2">Registrasi</legend>
+
+                <div class="space-y-1">
+                    <label class="block text-sm font-medium text-gray-700">Nama</label>
+                    <input type="text"
+                        class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-400 focus:border-transparent text-sm transition"/>
+                </div>
+
+                <div class="space-y-1">
+                    <label class="block text-sm font-medium text-gray-700">Password</label>
+                    <input type="password"
+                        class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-400 focus:border-transparent text-sm transition"/>
+                </div>
+            </fieldset>
+
+            <div class="space-y-3">
+                <label class="flex items-center gap-3 text-sm text-gray-700 cursor-pointer">
+                    <input type="checkbox" class="w-4 h-4 accent-indigo-600 rounded"/>
+                    Checkbox
+                </label>
+
+                <label class="flex items-center gap-3 text-sm text-gray-700 cursor-pointer">
+                    <input type="radio" class="w-4 h-4 accent-indigo-600"/>
+                    Radio
+                </label>
+            </div>
+
+            <div class="space-y-1">
+                <label class="block text-sm font-medium text-gray-700">Select</label>
+                <select class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-400 text-sm bg-white transition">
+                    <option>1</option>
+                    <option>2</option>
+                </select>
+            </div>
+
+            <div class="space-y-1">
+                <label class="block text-sm font-medium text-gray-700">Pesan</label>
+                <textarea rows="5"
+                    class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-400 text-sm resize-none transition">Ini textarea</textarea>
+            </div>
+
+            <button type="submit"
+                class="w-full py-2.5 px-6 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold rounded-lg transition-colors text-sm">
+                Simpan
+            </button>
+        </form>
+    </div>
+</body>
+</html>
